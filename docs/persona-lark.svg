@@ -1,0 +1,164 @@
+<!-- xiaolicheng · Persona Lark -->
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 548" width="1200" height="548" fill="#191a19" role="img" aria-labelledby="title description">
+  <title id="title">Persona Lark · 在飞书里，指挥 AI 团队。</title>
+  <desc id="description">研发同学收到导出数量有误的反馈，戴耳机的 AI 助手在一旁招手。</desc>
+  <style>
+    text { font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif }
+    .headline { font-size:94px; font-weight:900; letter-spacing:-4px; stroke:currentColor; stroke-width:2px }
+    .ink { stroke:#191a19; stroke-linejoin:round; stroke-linecap:round }
+    .line { fill:none; stroke-width:4 }
+    .paper { fill:#fffdf7 }
+    .accent { fill:#ff5226 }
+    .skin { fill:#ffbea5 }
+    @media (prefers-reduced-motion:no-preference) {
+      :target .desk-blink { transform-origin:340px 243px; animation:desk-blink 4.2s infinite }
+      :target .eyes { animation:look 8.4s infinite }
+      :target .steam { animation:steam 2.6s ease-in-out infinite }
+      :target .ticket { animation:bob 5.2s ease-in-out infinite }
+      :target .flight { animation:fly 5.2s ease-in-out infinite }
+      :target .buddy { animation:bob 3.2s ease-in-out infinite reverse }
+      :target .caret { animation:flash 1.2s steps(2,end) infinite }
+      :target .trail { animation:trail-dash 8s linear infinite }
+    }
+    @keyframes desk-blink { 0%,55%,59%,100%{transform:scaleY(1)} 57%{transform:scaleY(.07)} }
+    @keyframes look { 0%,25%,65%,100%{transform:none} 30%,60%{transform:translate(9px,4px)} }
+    @keyframes steam { 0%,100%{transform:translateY(4px);opacity:.4} 50%{transform:translateY(-5px)} }
+    @keyframes bob { 50%{transform:translateY(-9px)} }
+    @keyframes fly { 50%{transform:translate(8px,-8px)} }
+    @keyframes flash { 50%{opacity:0} }
+    @keyframes trail-dash { to{stroke-dashoffset:-120} }
+  </style>
+  <rect width="1200" height="548" rx="22" fill="#f5f1e8"/>
+  <g transform="translate(62 65)">
+    <path stroke="#ff5226" stroke-width="4.5" transform="rotate(-9 20 20)" d="M20 0V40M1 14L39 26M8 36L32 4M8 4L32 36M39 14L1 26"/>
+    <text x="53" y="34" font-size="42" font-weight="bold" letter-spacing="-1.7">Persona Lark</text>
+  </g>
+  <g class="headline" color="#191a19">
+    <text x="55" y="241">在飞书里，</text>
+    <text x="55" y="353">指挥<tspan x="249" fill="#ff5226" color="#ff5226">AI 团队。</tspan></text>
+  </g>
+  <g transform="translate(596 12) scale(.84)">
+    <defs>
+      <path id="spark" d="M0-24Q3-3 19 0Q3 3 0 24Q-3 3-19 0Q-3-3 0-24"/>
+      <path id="desk-star" d="M0-39V39M-37-12L37 12M-23 32L23-32M-23-32L23 32M37-12L-37 12" fill="none" stroke="currentColor" stroke-width="9"/>
+      <pattern id="halftone" width="7" height="7" patternUnits="userSpaceOnUse">
+        <circle cx="3" cy="3" r="1.25" fill="#191a19" opacity=".24"/>
+      </pattern>
+    </defs>
+    <circle cx="347" cy="278" r="233" class="accent"/>
+    <path fill="url(#halftone)" d="M116 251a233 233 0 0 0 462 62Q335 570 116 251"/>
+    <!-- A paper plane loops above the editor. -->
+    <path class="ink line trail" stroke-dasharray="6 9" d="M438 147C527 181 579 131 554 110S488 137 520 154Q571 180 606 88" style="stroke-width:2.7"/>
+    <g class="flight">
+      <g transform="rotate(-8 610 72)" class="ink" stroke-width="3.5">
+        <path d="M548 55L662 23L618 123L597 87L572 105L577 73Z" class="paper"/>
+        <path d="M548 55L662 23L577 73ZM597 87L662 23L618 123Z" class="accent"/>
+        <path d="M572 105L597 87L662 23Z"/>
+      </g>
+    </g>
+    <use class="shine" href="#spark" x="84" y="231"/>
+    <use class="shine" href="#spark" transform="translate(109 211) scale(.45)"/>
+    <use class="shine" href="#spark" transform="translate(618 347) scale(.67)"/>
+    <use href="#spark" transform="translate(169 292) scale(.7)" class="paper"/>
+    <path class="ink line surprise" d="M384 66q11-31 29-39M408 75l37-20M425 92l29-2" style="stroke-width:6"/>
+    <!-- Developer, with the glasses and bob from the film. -->
+    <path d="M186 219C186 101 248 64 325 69Q301 46 274 47Q316 31 343 67Q343 45 356 31Q352 55 358 70C464 72 491 157 486 225C589 347 454 393 340 387C172 399 120 299 186 219Z"/>
+    <path class="ink" stroke-width="5" fill="#95b8fb" d="M193 422Q196 325 294 320H399Q481 335 488 422Z"/>
+    <g transform="rotate(-6 340 236)">
+      <g class="ink skin" stroke-width="5">
+        <ellipse cx="221" cy="264" rx="22" ry="26"/>
+        <ellipse cx="461" cy="264" rx="22" ry="26"/>
+        <path d="M222 209C217 129 266 101 343 101S464 162 459 226L458 251C456 326 402 353 341 353S228 320 225 260Z"/>
+      </g>
+      <path d="M205 234Q192 84 338 78Q484 81 472 250L431 195L406 165L387 194L354 171L318 189L321 155Q266 201 205 234Z"/>
+      <path d="M265 136Q294 109 324 108M335 108l7 1" fill="none" stroke="#494946" stroke-linecap="round" stroke-width="7"/>
+      <g class="ink line" style="stroke-width:5.5">
+        <circle cx="287" cy="240" r="44"/>
+        <circle cx="396" cy="240" r="44"/>
+        <path d="M331 237Q342 233 352 237M243 235l-21 5M440 234l20-3M268 188l33 6M374 195l35-8"/>
+      </g>
+      <g class="eyes">
+        <g class="desk-blink">
+          <ellipse cx="281" cy="243" rx="8" ry="15"/>
+          <ellipse cx="390" cy="243" rx="8" ry="15"/>
+        </g>
+      </g>
+      <g stroke="#f68769" stroke-width="4" stroke-linecap="round">
+        <path d="M254 280l-5 8m15-8-5 8m170-8-5 8m15-8-5 8"/>
+      </g>
+      <ellipse cx="341" cy="302" rx="13" ry="15"/>
+      <path fill="#95b8fb" class="ink" stroke-width="3" d="M452 165Q423 192 439 203C457 216 463 198 452 165Z"/>
+    </g>
+    <!-- A bug report and a small terminal. -->
+    <g class="ticket">
+      <g transform="rotate(-8 140 121)">
+        <path id="bubble" d="M43 78H242Q258 78 258 94V145Q258 161 242 161H213L216 190L176 161H43Q27 161 27 145V94Q27 78 43 78Z" transform="translate(4 6)"/>
+        <use href="#bubble" transform="translate(-4 -6)" class="ink paper" stroke-width="3.6"/>
+        <g transform="translate(63 120)" class="ink" stroke-width="3.6">
+          <path d="M-6-13l-5-7m17 7 5-7M-17 0h34M-9-6l-7-5m25 5 7-5m-25 17-7 6m25-6 7 6" fill="none"/>
+          <rect x="-10" y="-14" width="20" height="29" rx="10" class="accent"/>
+          <path d="M-10-4h20M0 3v10"/>
+        </g>
+        <text x="91" y="132" font-family="Helvetica Neue, Arial, sans-serif" font-weight="bold" font-size="34" letter-spacing="-1">128 → 20?</text>
+      </g>
+    </g>
+    <g transform="rotate(9 562 250)">
+      <rect x="500" y="200" width="129" height="103" rx="12"/>
+      <rect class="ink paper" stroke-width="3.5" x="495" y="194" width="129" height="103" rx="12"/>
+      <path d="M496 220H624" stroke="#191a19" stroke-width="3"/>
+      <circle cx="509" cy="208" r="4" class="accent"/><circle cx="522" cy="208" r="4"/><circle cx="535" cy="208" r="4"/>
+      <path class="ink line" style="stroke-width:6" d="M532 244L514 257L532 270M561 237L547 276M575 244L593 257L575 270"/>
+      <path d="M607 239V277" stroke="#ff5226" stroke-width="5" class="caret"/>
+    </g>
+    <!-- Desk -->
+    <path class="ink line" d="M21 490H662M72 505H166M488 505H586M601 505H616"/>
+    <g class="ink" stroke-width="4">
+      <path class="line steam" d="M67 389c12-21-13-20 0-45M90 378c11-15-16-26 0-49M111 388c12-14-9-20 1-39"/>
+      <path class="paper" d="M60 425C15 404 15 476 61 456L64 469C-8 491 4 388 62 410Z"/>
+      <path d="M47 406H138L132 473Q130 488 117 488H67Q53 488 52 473Z" class="paper"/>
+      <ellipse cx="92.5" cy="406" rx="45.5" ry="10" class="paper"/>
+      <ellipse cx="92.5" cy="409" rx="33" ry="5" stroke="none"/>
+    </g>
+    <use href="#desk-star" transform="translate(92 451) scale(.46) rotate(10)" color="#ff5226"/>
+    <path d="M186 476L169 345Q167 323 188 323H497Q517 323 515 345L499 476Z" fill="#393a37" class="ink" stroke-width="8"/>
+    <path d="M181 345Q181 335 192 335H490" stroke="#575854" stroke-width="3" fill="none"/>
+    <use href="#desk-star" transform="translate(342 400) rotate(-10)" color="#f5f1e8"/>
+    <rect x="145" y="469" width="395" height="21" rx="7"/>
+    <path stroke="#f5f1e8" stroke-width="3" d="M150 474H532"/>
+    <path d="M300 474H383L378 480H304Z"/>
+    <!-- The reviewer -->
+    <path d="M536 447H642V487H536Z"/>
+    <g class="ink" stroke-width="3.5">
+      <path class="paper" d="M522 472H649V489H522Q513 481 522 472Z"/>
+      <path class="accent" d="M532 453H641Q648 461 641 472H532Z"/>
+      <path d="M529 480H622M569 462H639" stroke-width="2"/>
+    </g>
+    <g class="buddy">
+      <g transform="translate(577 405) rotate(9)">
+        <path class="ink line wave" d="M-33-20Q-79-2-63 34M37-23Q86-24 76-52" style="stroke-width:6"/>
+        <path class="ink line wave" d="M68-60l8 8 8-10M76-64v12"/>
+        <circle r="47" class="ink accent" stroke-width="4"/>
+        <path class="ink line" d="M-45 6A46 46 0 1 1 45 6" style="stroke-width:6"/>
+        <rect x="-55" y="-8" width="18" height="35" rx="8"/>
+        <rect x="37" y="-8" width="18" height="35" rx="8"/>
+        <ellipse cx="-19" cy="-2" rx="4" ry="9"/>
+        <ellipse cx="8" cy="-2" rx="4" ry="9"/>
+        <path class="ink line" d="M-18 17Q-5 33 9 15"/>
+      </g>
+    </g>
+  </g>
+  <path d="M0 461H1200V526Q1200 548 1178 548H22Q0 548 0 526Z"/>
+  <g fill="#f5f1e8" font-weight="bold" font-size="34" text-anchor="middle" letter-spacing="-1">
+    <text x="124" y="516">Codex</text>
+    <text x="346" y="516" style="font-family:Georgia,serif">Claude</text>
+    <text x="577" y="516" font-weight="500">Gemini</text>
+    <text x="798" y="516" font-style="italic">GLM</text>
+    <text x="1040" y="516">CodeBuddy</text>
+  </g>
+  <g color="#ff5226">
+    <use href="#desk-star" transform="translate(231 504) scale(.32)"/>
+    <use href="#desk-star" transform="translate(461 504) scale(.32)"/>
+    <use href="#desk-star" transform="translate(692 504) scale(.32)"/>
+    <use href="#desk-star" transform="translate(900 504) scale(.32)"/>
+  </g>
+</svg>
